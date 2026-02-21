@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Track Alert</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tracking Alert</h1>
+    <p class="sub">Alert ID: <b id="aid"></b></p>
+
+    <div class="card">
+      <div id="statusBox" class="status">Loading…</div>
+      <div id="details" class="tiny"></div>
+    </div>
+
+    <p class="tiny"><a href="/student">Back to Student</a></p>
+  </div>
+
+  <script>
+    const ALERT_ID = "{{ alert_id }}";
+  </script>
+  <script src="/static/student.js"></script>
+</body>
+</html>

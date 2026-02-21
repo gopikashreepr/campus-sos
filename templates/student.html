@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Campus SOS - Student</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="container">
+    <h1>Campus SOS</h1>
+    <p class="sub">One-tap emergency alert to campus security.</p>
+
+    <div class="card">
+      <label>Student Name</label>
+      <input id="studentName" placeholder="Eg: Gops" />
+
+      <label>Student ID (optional)</label>
+      <input id="studentId" placeholder="Eg: AI2026-001" />
+
+      <label>Emergency Type</label>
+      <select id="type">
+        <option>Medical</option>
+        <option>Harassment</option>
+        <option>Accident</option>
+        <option>Fire</option>
+        <option>Other</option>
+      </select>
+
+      <label>Location</label>
+      <select id="location">
+        <option>Block A</option>
+        <option>Block B</option>
+        <option>Canteen</option>
+        <option>Library</option>
+        <option>Main Gate</option>
+        <option>Hostel</option>
+        <option>Ground</option>
+      </select>
+
+      <label>Message (optional)</label>
+      <textarea id="message" placeholder="Short details…"></textarea>
+
+      <button id="sosBtn" class="danger">🚨 SOS</button>
+
+      <div id="result" class="result"></div>
+    </div>
+
+    <p class="tiny">For demo: open <b>/admin</b> in another tab.</p>
+  </div>
+
+  <script src="/static/student.js"></script>
+</body>
+</html>
